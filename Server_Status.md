@@ -1,1 +1,1 @@
-Only static contents hosting is enabled. The backend is not deployed.
+http://leidenschaft.cn/django/static/index.html
